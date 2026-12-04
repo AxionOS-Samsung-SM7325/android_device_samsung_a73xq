@@ -45,3 +45,8 @@ PRODUCT_SHIPPING_API_LEVEL := 31
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint="samsung/a73xqxx/a73xq:11/RP1A.200720.012/A736BXXUAEXK4:user/release-keys" \
     BuildDesc="a73xqxx-user 11 RP1A.200720.012 A736BXXUAEXK4 release-keys"
+
+# AxionOS camera & signing
+AXION_CAMERA_FRONT_INFO := 32
+AXION_CAMERA_REAR_INFO := 108,12,5
+-include vendor/lineage-priv/keys/keys.mk
